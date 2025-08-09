@@ -1,0 +1,92 @@
+$ lua
+Lua 5.4.7  Copyright (C) 1994-2024 Lua.org, PUC-Rio
+inspect=require("inspect")
+flux=require("flux")
+inspect(flux)
+
+{
+  remove = <function 1>,
+  to = <function 2>,
+  update = <function 3>,
+  <metatable> = <1>{
+    __index = <table 1>,
+    _version = "0.1.5",
+    add = <function 4>,
+    clear = <function 5>,
+    easing = {
+      backin = <function 6>,
+      backinout = <function 7>,
+      backout = <function 8>,
+      circin = <function 9>,
+      circinout = <function 10>,
+      circout = <function 11>,
+      cubicin = <function 12>,
+      cubicinout = <function 13>,
+      cubicout = <function 14>,
+      elasticin = <function 15>,
+      elasticinout = <function 16>,
+      elasticout = <function 17>,
+      expoin = <function 18>,
+      expoinout = <function 19>,
+      expoout = <function 20>,
+      linear = <function 21>,
+      quadin = <function 22>,
+      quadinout = <function 23>,
+      quadout = <function 24>,
+      quartin = <function 25>,
+      quartinout = <function 26>,
+      quartout = <function 27>,
+      quintin = <function 28>,
+      quintinout = <function 29>,
+      quintout = <function 30>,
+      sinein = <function 31>,
+      sineinout = <function 32>,
+      sineout = <function 33>
+    },
+    group = <function 34>,
+    remove = <function 35>,
+    to = <function 36>,
+    tweens = {},
+    update = <function 37>
+  }
+}
+
+
+-- commented out
+{
+  remove = <function 1>,
+  to = <function 2>,
+  update = <function 3>,
+  <metatable> = <1>{
+    __index = <table 1>,
+    _version = "0.1.5",
+    add = <function 4>,
+    clear = <function 5>,
+    easing = {
+      linear = <function 6>
+    },
+    group = <function 7>,
+    remove = <function 8>,
+    to = <function 9>,
+    tweens = {},
+    update = <function 10>
+  }
+}
+
+-- tween
+inspect=require("inspect")
+tween = require("flux")
+inspect(tween)
+
+<1>{
+  __index = <table 1>,
+  after = <function 1>,
+  delay = <function 2>,
+  ease = <function 3>,
+  init = <function 4>,
+  new = <function 5>,
+  oncomplete = <function 6>,
+  onstart = <function 7>,
+  onupdate = <function 8>,
+  stop = <function 9>,
+}
